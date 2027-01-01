@@ -1,0 +1,3 @@
+# 산소케어.com → https://o2joy.co.kr/ 리다이렉트 전용
+User-agent: *
+Allow: /
